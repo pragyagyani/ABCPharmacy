@@ -1,7 +1,30 @@
+using ABCPharmacy.Repositories;
+using ABCPharmacy.Services;
+
 var builder = WebApplication.CreateBuilder(args);
 
 // Add services to the container.
 builder.Services.AddControllersWithViews();
+
+builder.Services.AddScoped<
+    IMedicineRepository,
+    MedicineRepository>();
+
+builder.Services.AddScoped<
+    IMedicineService,
+    MedicineService>();
+
+builder.Services.AddScoped<
+    ISalesRepository,
+    SalesRepository>();
+
+builder.Services.AddScoped<
+    ISalesService,
+    SalesService>();
+
+builder.Services.AddEndpointsApiExplorer();
+builder.Services.AddSwaggerGen();
+
 
 var app = builder.Build();
 
@@ -13,12 +36,19 @@ if (!app.Environment.IsDevelopment())
     app.UseHsts();
 }
 
+app.UseSwagger();
+app.UseSwaggerUI();
+
 app.UseHttpsRedirection();
 app.UseRouting();
+
+
 
 app.UseAuthorization();
 
 app.MapStaticAssets();
+
+app.MapControllers();
 
 app.MapControllerRoute(
     name: "default",

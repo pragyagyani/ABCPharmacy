@@ -1,1 +1,8 @@
-[]
+[
+  {
+    "Id": "b01a04d8-daa4-4183-882b-83a04b200b4b",
+    "MedicineId": "23001d3c-55ff-4bd9-ba97-9429c824b573",
+    "QuantitySold": 2,
+    "SaleDate": "2026-06-07T10:02:02.0104314Z"
+  }
+]

@@ -1,0 +1,47 @@
+[
+  {
+    "Id": "fed448b5-0d8f-489c-9e4a-f8d4f05c881d",
+    "FullName": "Crocin",
+    "Notes": "Fever medicine",
+    "ExpiryDate": "2027-01-01T00:00:00",
+    "Quantity": 50,
+    "Price": 15.50,
+    "Brand": "GSK"
+  },
+  {
+    "Id": "f2423bbb-636f-4765-82c5-87fc08b143ed",
+    "FullName": "Wikorly",
+    "Notes": "                    cold",
+    "ExpiryDate": "2026-06-30T00:00:00",
+    "Quantity": 2,
+    "Price": 13,
+    "Brand": "Aembecia"
+  },
+  {
+    "Id": "23001d3c-55ff-4bd9-ba97-9429c824b573",
+    "FullName": "Dolo 650",
+    "Notes": "                    fever",
+    "ExpiryDate": "2027-06-01T00:00:00",
+    "Quantity": 98,
+    "Price": 3.5,
+    "Brand": " Micro Labs"
+  },
+  {
+    "Id": "f7f605cb-e35b-4e63-89e0-0dc4889e14fb",
+    "FullName": "B-complex",
+    "Notes": "                    vitamin",
+    "ExpiryDate": "2026-06-08T00:00:00",
+    "Quantity": 53,
+    "Price": 7,
+    "Brand": "Astor"
+  },
+  {
+    "Id": "2521c309-8280-48c3-b088-7811c8b27c92",
+    "FullName": "qas",
+    "Notes": "                    pain",
+    "ExpiryDate": "2026-09-24T00:00:00",
+    "Quantity": 1,
+    "Price": 12,
+    "Brand": "zee"
+  }
+]
